@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💌</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .box {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 420px;
+      margin: auto;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    .intro {
+      font-size: 16px;
+      margin-bottom: 25px;
+      white-space: pre-line;
+    }
+
+    .envelope {
+      font-size: 90px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .envelope:hover {
+      transform: scale(1.2);
+    }
+
+    .message {
+      display: none;
+      margin-top: 25px;
+      font-size: 17px;
+      line-height: 1.5;
+    }
+
+    img {
+      margin-top: 20px;
+      width: 100%;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <div class="intro">
+Warning ⚠️
+This envelope carries something real,
+from my heart to yours,
+made by a very sorry guy
+who misses your smile
+and never wants to lose you 💌
+    </div>
+
+    <div class="envelope" onclick="openEnvelope()">💌</div>
+
+    <div id="message" class="message">
+      <p>
+        I know I messed up…  
+        and I won’t pretend I didn’t.  
+        I just want you to know that you matter to me  
+        more than my pride, more than my mistakes.  
+        If this makes you smile even a little,  
+        then it was worth it 🤍
+      </p>
+
+      <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" alt="funny gif">
+    </div>
+  </div>
+
+  <script>
+    function openEnvelope() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
